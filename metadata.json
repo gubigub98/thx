@@ -1,0 +1,5 @@
+{
+  "name": "Kopfrechenmeister",
+  "description": "Ein interaktives KO-System Kopfrechenspiel für mehrere Teilnehmer.",
+  "requestFramePermissions": []
+}
